@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "SDKVersion": 2,
+  "UUID": "com.gege.ai-usage",
+  "Name": "AI Usage",
+  "Version": "1.0.0.0",
+  "Author": "g2rmano",
+  "Description": "Uso de 5h e da semana do Claude, ChatGPT (Codex) e Antigravity nas teclas.",
+  "Category": "AI Usage",
+  "CategoryIcon": "imgs/category-icon",
+  "Icon": "imgs/plugin-icon",
+  "CodePath": "bin/plugin.js",
+  "Nodejs": { "Version": "24" },
+  "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+  "Software": { "MinimumVersion": "7.1" },
+  "Actions": [
+    {
+      "UUID": "com.gege.ai-usage.claude",
+      "Name": "Claude",
+      "Tooltip": "Uso do Claude: 5h, semana e plano.",
+      "Icon": "imgs/actions/claude/icon",
+      "Controllers": ["Keypad"],
+      "UserTitleEnabled": false,
+      "States": [{ "Image": "imgs/actions/claude/key", "ShowTitle": false }]
+    },
+    {
+      "UUID": "com.gege.ai-usage.codex",
+      "Name": "ChatGPT (Codex)",
+      "Tooltip": "Uso do ChatGPT/Codex: 5h, semana e plano.",
+      "Icon": "imgs/actions/codex/icon",
+      "Controllers": ["Keypad"],
+      "UserTitleEnabled": false,
+      "States": [{ "Image": "imgs/actions/codex/key", "ShowTitle": false }]
+    },
+    {
+      "UUID": "com.gege.ai-usage.agy",
+      "Name": "Antigravity",
+      "Tooltip": "Uso do Antigravity: 5h, semana e outros grupos.",
+      "Icon": "imgs/actions/agy/icon",
+      "Controllers": ["Keypad"],
+      "UserTitleEnabled": false,
+      "States": [{ "Image": "imgs/actions/agy/key", "ShowTitle": false }]
+    }
+  ]
+}

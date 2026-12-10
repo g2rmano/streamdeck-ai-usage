@@ -1,0 +1,31 @@
+{
+  "name": "streamdeck-ai-usage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stream Deck keys showing 5h and weekly usage of Claude, ChatGPT (Codex) and Antigravity.",
+  "type": "module",
+  "scripts": {
+    "build": "node esbuild.mjs",
+    "watch": "node esbuild.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "assets": "node scripts/gen-assets.mjs",
+    "preview": "node scripts/preview.mjs",
+    "link": "streamdeck link com.gege.ai-usage.sdPlugin",
+    "restart": "streamdeck restart com.gege.ai-usage",
+    "validate": "streamdeck validate com.gege.ai-usage.sdPlugin",
+    "pack": "streamdeck pack com.gege.ai-usage.sdPlugin --output dist --force",
+    "verify": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^3.0.8"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.10.7",
+    "@elgato/utils": "^0.7.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+preview/
+dist/
+com.gege.ai-usage.sdPlugin/bin/
+com.gege.ai-usage.sdPlugin/logs/
+*.log
+logs/
+.impeccable/
